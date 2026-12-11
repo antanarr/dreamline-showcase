@@ -18,7 +18,7 @@ People write or record a dream, even a fragment, and get a reading they can come
 ## How it fits together
 
 ```mermaid
-flowchart LR
+flowchart TD
   subgraph Apple["Apple devices"]
     iOS[iPhone app<br/>SwiftUI]
     Watch[Watch app<br/>and complications]
